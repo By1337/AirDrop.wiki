@@ -20,4 +20,7 @@
 ![Screenshot_10](https://user-images.githubusercontent.com/115788253/203699797-f32cdb08-0624-49a7-8456-fb4fd631fd63.png)
 
 После можно подредактировать предметы с помощью - /air gui <шанс>
+
+![Screenshot_4](https://user-images.githubusercontent.com/115788253/203701367-09a6b2cd-a8be-4118-a132-92e71ce0ec4e.png)
+
 И создать тестовый сундук с лутом /air chest
